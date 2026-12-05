@@ -1,0 +1,261 @@
+{
+  "version": "1.1.278",
+  "notes": "Ícones redesenhados no menu do cupom fiscal: câmera, galeria e documento.",
+  "publishedAt": "2026-12-05T02:38:02.637Z",
+  "bundle": {
+    "file": "bundle-1.1.278.zip",
+    "sha256": "2f802f0f817a9709d4a5e39509982f34606024dd728cdd791236505e36d6486c",
+    "size": 6328394,
+    "minNativeCode": 16
+  },
+  "apk": {
+    "file": "app-1.1.201.apk",
+    "sha256": "868f469f07044171e428e15afdce0b9bb302d37f3e3283f57e7f7d0d4f6e1c20",
+    "size": 12365230,
+    "versionCode": 16,
+    "versionName": "1.1.201",
+    "notes": "Versão completa com a proteção contra cópias e os 13 bancos novos nas notificações."
+  },
+  "history": [
+    {
+      "version": "1.1.278",
+      "notes": "Ícones redesenhados no menu do cupom fiscal: câmera, galeria e documento.",
+      "publishedAt": "2026-12-05T02:38:02.637Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.277",
+      "notes": "O botão de cupom fiscal do lançamento ganhou ícone novo e abre um menu em círculo com Tirar foto, Galeria e PDF.",
+      "publishedAt": "2026-12-05T02:35:06.312Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.276",
+      "notes": "No lançamento, o botão de cupom fiscal agora oferece Tirar foto, Da galeria ou PDF da nota. Pela foto, a IA lê os itens, o total e a loja e preenche o lançamento para você conferir.",
+      "publishedAt": "2026-12-05T02:31:43.579Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.275",
+      "notes": "Na lista de compras, Conferir com a nota fiscal agora tem Foto do cupom: tire uma foto e a IA lê os itens, marca o que bate com a lista e corrige os preços. O PDF da NFC-e continua como opção.",
+      "publishedAt": "2026-12-05T02:23:31.344Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.274",
+      "notes": "Despensa mais clara: Em casa é o que você anotou; os palpites do app ficam em Sugestões pelo seu histórico, cada um com Tenho em casa (anota a quantidade) e Pôr na lista.",
+      "publishedAt": "2026-12-05T02:18:08.829Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.273",
+      "notes": "Despensa com quantidade: anote o que tem em casa e use o − e o + (zerou, aparece como Acabou e vira atalho na lista). A IA, por texto ou voz, agora atualiza a despensa (acabou o leite, só tenho 2 cafés) e cria listas de compras com os itens, sempre pedindo sua confirmação.",
+      "publishedAt": "2026-12-05T02:05:13.982Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.272",
+      "notes": "A lista de compras agora é só uma lista: em vez de Finalizar compra, o botão Concluído tira os itens marcados sem lançar gasto. O preço dos itens é opcional e a Despensa continua aprendendo com as listas concluídas.",
+      "publishedAt": "2026-12-05T01:57:50.987Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.271",
+      "notes": "Despensa: cada item tem o menu Já tenho em casa (recomeça a contagem) e Não sugerir mais (esconde, com opção de trazer de volta). Compras ganhou uma descrição no topo e o card de reserva explica para que serve.",
+      "publishedAt": "2026-12-05T01:53:48.878Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.270",
+      "notes": "Ajuste visual: a fileira Acabando em casa da lista de compras não mostra mais a barra de rolagem.",
+      "publishedAt": "2026-12-05T01:48:53.604Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.269",
+      "notes": "Compras ganhou a aba Despensa, que avisa o que deve estar acabando em casa pelo seu histórico; dá para adicionar vários itens de uma vez escrevendo ou falando (ex.: 2kg arroz, leite, 6 ovos); e o botão Conferir com a nota fiscal lê o PDF da NFC-e, marca os itens da lista e corrige os preços.",
+      "publishedAt": "2026-12-05T01:44:00.273Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.268",
+      "notes": "Compras em tela cheia com novo visual; a lista mostra quanto sobra na reserva e já lança a compra nela; itens comprados antes vêm com o último preço e a dica do mercado mais barato; e o card Mais barato no... simula a lista em cada mercado.",
+      "publishedAt": "2026-12-05T01:34:23.147Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.267",
+      "notes": "Atalho da lista de compras na Início (no lugar da nota fiscal) e o % do ritmo das reservas agora se atualiza ao virar o dia e ao voltar para o app.",
+      "publishedAt": "2026-12-05T01:22:53.170Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.266",
+      "notes": "IA lista todos os gastos de um dia, inclusive no crédito, e diz de qual reserva saiu cada um",
+      "publishedAt": "2026-12-04T21:09:03.082Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.265",
+      "notes": "Só Pix e débito saem das reservas; compras no crédito não pesam no Livre de hoje",
+      "publishedAt": "2026-12-04T20:47:30.340Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.264",
+      "notes": "Calendário do perfil mostra quanto você economizou (ou passou) em cada dia e no mês",
+      "publishedAt": "2026-12-04T15:59:53.430Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.263",
+      "notes": "Editar uma reserva não troca mais o valor do mês sem você mexer nele",
+      "publishedAt": "2026-12-04T15:55:24.845Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.262",
+      "notes": "Reservas mostram qual semana do mês; ao editar uma reserva, cada categoria mostra em qual reserva está e pode ser trazida",
+      "publishedAt": "2026-12-04T15:47:27.304Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.261",
+      "notes": "Reservas mostram quanto usou e quanto resta na semana e quanto usou hoje",
+      "publishedAt": "2026-12-04T15:45:52.026Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.260",
+      "notes": "Saldo igual ao banco (compra no crédito não sai duas vezes); com reservas ligadas todo gasto cai numa reserva; Com a economia de volta no Livre hoje",
+      "publishedAt": "2026-12-04T15:44:20.300Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.259",
+      "notes": "O app só pergunta se é dívida quando a compra é parcelada em 3 meses ou mais",
+      "publishedAt": "2026-12-03T20:58:44.848Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.258",
+      "notes": "Dívidas novas entram no Meu plano: marque 'Faz parte de uma dívida' no lançamento, e a Início pergunta quando aparece uma compra parcelada nova",
+      "publishedAt": "2026-12-03T20:56:45.203Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.257",
+      "notes": "Meu plano calcula sozinho quanto falta das dívidas parceladas e abate cada parcela paga",
+      "publishedAt": "2026-12-03T20:50:25.279Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.256",
+      "notes": "Previsão da espera do salário agora aparece como uma frase simples embaixo do saldo",
+      "publishedAt": "2026-12-03T20:44:37.572Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.255",
+      "notes": "Novo visual do indicador da semana de espera do salário: sobra prevista, ritmo usado na conta e valor por dia",
+      "publishedAt": "2026-12-03T20:43:32.245Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.254",
+      "notes": "Salário sem dia certo: o Livre para hoje do começo do mês divide o que sobrou pelos dias até o fim da sua semana de espera",
+      "publishedAt": "2026-12-03T20:40:08.186Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.253",
+      "notes": "Nova projeção na Início: quanto sobra para a semana de espera do salário (4–8 jan), com simulador do ritmo de gasto",
+      "publishedAt": "2026-12-03T20:36:57.987Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.252",
+      "notes": "Editar um lançamento (ex.: trocar a categoria) não mostra mais o aviso de duplicado",
+      "publishedAt": "2026-12-03T20:32:39.129Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.251",
+      "notes": "Cálculo da reserva de emergência ficou consistente com a data",
+      "publishedAt": "2026-12-03T20:23:53.780Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.250",
+      "notes": "Livre para hoje não fica mais negativo quando o gasto sai de uma reserva de uso",
+      "publishedAt": "2026-12-03T20:21:14.391Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.249",
+      "notes": "Cartões mostram o que falta pagar da fatura atual (paga ou adiantada = R$ 0)",
+      "publishedAt": "2026-12-03T00:06:05.888Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.248",
+      "notes": "Cartões: fatura adiantada aparece como Adiantada (ou quanto falta)",
+      "publishedAt": "2026-12-03T00:04:10.206Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.247",
+      "notes": "Livre para hoje mostra também o diário do Transporte",
+      "publishedAt": "2026-12-02T23:57:29.410Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.246",
+      "notes": "Card Gastos mostra o gasto das reservas de uso desde que você ligou",
+      "publishedAt": "2026-12-02T23:53:33.376Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.245",
+      "notes": "Ritmo das reservas conta a partir do dia em que você ligou",
+      "publishedAt": "2026-12-02T23:45:44.015Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.244",
+      "notes": "Reservas de uso: valor da semana conta a partir do dia em que você ligou",
+      "publishedAt": "2026-12-02T23:42:33.016Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.243",
+      "notes": "Livre para hoje não passa do saldo livre real; sem saldo livre, mostra o diário da reserva",
+      "publishedAt": "2026-12-02T23:34:53.247Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.242",
+      "notes": "Botão 'Pagar hoje' da fatura agora fecha a tela",
+      "publishedAt": "2026-12-02T23:22:03.337Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.241",
+      "notes": "Pagamento de fatura avisado pelo banco vira pagamento da fatura (não gasto). Adiantamento de fatura não some mais",
+      "publishedAt": "2026-12-02T23:18:53.961Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.240",
+      "notes": "Adiantar fatura: pague hoje uma fatura futura (toda ou parte) e ela some do vencimento",
+      "publishedAt": "2026-12-02T23:10:00.037Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.239",
+      "notes": "Saldo da Início não soma as reservas de uso enquanto elas estão desligadas",
+      "publishedAt": "2026-12-02T22:23:07.254Z",
+      "kind": "web"
+    }
+  ]
+}
