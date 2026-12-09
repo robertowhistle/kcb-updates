@@ -1,0 +1,261 @@
+{
+  "version": "1.1.295",
+  "notes": "Tela Onde mais gastei redesenhada",
+  "publishedAt": "2026-12-09T23:49:58.517Z",
+  "bundle": {
+    "file": "bundle-1.1.295.zip",
+    "sha256": "72898a1b193cac9c75fe65381095ae7352a1eb794b8844e6f5114406f56dcbcd",
+    "size": 6508499,
+    "minNativeCode": 19
+  },
+  "apk": {
+    "file": "app-1.1.292.apk",
+    "sha256": "cd6ba9a085c9222568e64e53af8be3b3f6eab90882da01f3c938de5c720c8e40",
+    "size": 12755530,
+    "versionCode": 19,
+    "versionName": "1.1.292",
+    "notes": "O app agora se chama Dindin, com ícone novo"
+  },
+  "history": [
+    {
+      "version": "1.1.295",
+      "notes": "Tela Onde mais gastei redesenhada",
+      "publishedAt": "2026-12-09T23:49:58.517Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.294",
+      "notes": "Botões de Onde mais gastei voltam a mostrar o texto",
+      "publishedAt": "2026-12-09T23:45:37.458Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.293",
+      "notes": "A IA agora se chama Dindin IA",
+      "publishedAt": "2026-12-09T23:39:42.489Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.292",
+      "notes": "O app agora se chama Dindin, com ícone novo",
+      "publishedAt": "2026-12-09T23:34:21.069Z",
+      "kind": "apk"
+    },
+    {
+      "version": "1.1.291",
+      "notes": "Dica do dia: no máximo uma notificação, 1 h antes de sair — sugere ir/voltar a pé quando o tempo está bom e avisa chuva no trajeto",
+      "publishedAt": "2026-12-09T23:30:09.097Z",
+      "kind": "apk"
+    },
+    {
+      "version": "1.1.290",
+      "notes": "Novo: ida e volta do trabalho (Perfil > Onde mais gastei) com horários, confirmação pelo GPS e médias por dia, semana e mês. Resumo da IA fala só das reservas de uso",
+      "publishedAt": "2026-12-09T23:24:26.511Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.289",
+      "notes": "Janela Reservas de uso mais enxuta",
+      "publishedAt": "2026-12-09T23:10:52.328Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.288",
+      "notes": "Card Gastos mais limpo",
+      "publishedAt": "2026-12-09T23:08:23.401Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.287",
+      "notes": "Atividade recente rola com o dedo, sem barra",
+      "publishedAt": "2026-12-09T23:04:54.517Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.286",
+      "notes": "Card Gastos da Início explica melhor os valores",
+      "publishedAt": "2026-12-09T23:02:56.826Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.285",
+      "notes": "Resumo da semana nas Recomendações da IA mais completo: quais reservas passaram, o que pesou, o que ficou fora delas e quanto gastar por dia até sábado",
+      "publishedAt": "2026-12-09T23:01:02.026Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.284",
+      "notes": "Barra do A recuperar mais limpa",
+      "publishedAt": "2026-12-09T22:56:01.259Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.283",
+      "notes": "Indicador do ritmo das reservas na Início com visual novo",
+      "publishedAt": "2026-12-09T22:52:31.692Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.282",
+      "notes": "Recomendações da IA mostram um resumo da sua semana com alerta ou parabéns e um mini plano",
+      "publishedAt": "2026-12-09T22:50:53.229Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.281",
+      "notes": "Espera do salário guarda o valor que você define; Investimentos abre sem pedir a digital",
+      "publishedAt": "2026-12-09T22:47:39.056Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.280",
+      "notes": "Reserva de uso com dias da semana (ex.: Transporte seg–sex); calendário do Perfil escuro; barra A recuperar nova; histórico mensal do consumo da IA",
+      "publishedAt": "2026-12-09T22:44:29.470Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.279",
+      "notes": "Calendário mostra quanto passou ou economizou em cada reserva por semana; nova tela Onde mais gastei (local de cada gasto, casa e trabalho); Atividade recente com rolagem",
+      "publishedAt": "2026-12-09T22:36:28.458Z",
+      "kind": "apk"
+    },
+    {
+      "version": "1.1.278",
+      "notes": "Ícones redesenhados no menu do cupom fiscal: câmera, galeria e documento.",
+      "publishedAt": "2026-12-05T02:38:02.637Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.277",
+      "notes": "O botão de cupom fiscal do lançamento ganhou ícone novo e abre um menu em círculo com Tirar foto, Galeria e PDF.",
+      "publishedAt": "2026-12-05T02:35:06.312Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.276",
+      "notes": "No lançamento, o botão de cupom fiscal agora oferece Tirar foto, Da galeria ou PDF da nota. Pela foto, a IA lê os itens, o total e a loja e preenche o lançamento para você conferir.",
+      "publishedAt": "2026-12-05T02:31:43.579Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.275",
+      "notes": "Na lista de compras, Conferir com a nota fiscal agora tem Foto do cupom: tire uma foto e a IA lê os itens, marca o que bate com a lista e corrige os preços. O PDF da NFC-e continua como opção.",
+      "publishedAt": "2026-12-05T02:23:31.344Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.274",
+      "notes": "Despensa mais clara: Em casa é o que você anotou; os palpites do app ficam em Sugestões pelo seu histórico, cada um com Tenho em casa (anota a quantidade) e Pôr na lista.",
+      "publishedAt": "2026-12-05T02:18:08.829Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.273",
+      "notes": "Despensa com quantidade: anote o que tem em casa e use o − e o + (zerou, aparece como Acabou e vira atalho na lista). A IA, por texto ou voz, agora atualiza a despensa (acabou o leite, só tenho 2 cafés) e cria listas de compras com os itens, sempre pedindo sua confirmação.",
+      "publishedAt": "2026-12-05T02:05:13.982Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.272",
+      "notes": "A lista de compras agora é só uma lista: em vez de Finalizar compra, o botão Concluído tira os itens marcados sem lançar gasto. O preço dos itens é opcional e a Despensa continua aprendendo com as listas concluídas.",
+      "publishedAt": "2026-12-05T01:57:50.987Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.271",
+      "notes": "Despensa: cada item tem o menu Já tenho em casa (recomeça a contagem) e Não sugerir mais (esconde, com opção de trazer de volta). Compras ganhou uma descrição no topo e o card de reserva explica para que serve.",
+      "publishedAt": "2026-12-05T01:53:48.878Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.270",
+      "notes": "Ajuste visual: a fileira Acabando em casa da lista de compras não mostra mais a barra de rolagem.",
+      "publishedAt": "2026-12-05T01:48:53.604Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.269",
+      "notes": "Compras ganhou a aba Despensa, que avisa o que deve estar acabando em casa pelo seu histórico; dá para adicionar vários itens de uma vez escrevendo ou falando (ex.: 2kg arroz, leite, 6 ovos); e o botão Conferir com a nota fiscal lê o PDF da NFC-e, marca os itens da lista e corrige os preços.",
+      "publishedAt": "2026-12-05T01:44:00.273Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.268",
+      "notes": "Compras em tela cheia com novo visual; a lista mostra quanto sobra na reserva e já lança a compra nela; itens comprados antes vêm com o último preço e a dica do mercado mais barato; e o card Mais barato no... simula a lista em cada mercado.",
+      "publishedAt": "2026-12-05T01:34:23.147Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.267",
+      "notes": "Atalho da lista de compras na Início (no lugar da nota fiscal) e o % do ritmo das reservas agora se atualiza ao virar o dia e ao voltar para o app.",
+      "publishedAt": "2026-12-05T01:22:53.170Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.266",
+      "notes": "IA lista todos os gastos de um dia, inclusive no crédito, e diz de qual reserva saiu cada um",
+      "publishedAt": "2026-12-04T21:09:03.082Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.265",
+      "notes": "Só Pix e débito saem das reservas; compras no crédito não pesam no Livre de hoje",
+      "publishedAt": "2026-12-04T20:47:30.340Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.264",
+      "notes": "Calendário do perfil mostra quanto você economizou (ou passou) em cada dia e no mês",
+      "publishedAt": "2026-12-04T15:59:53.430Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.263",
+      "notes": "Editar uma reserva não troca mais o valor do mês sem você mexer nele",
+      "publishedAt": "2026-12-04T15:55:24.845Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.262",
+      "notes": "Reservas mostram qual semana do mês; ao editar uma reserva, cada categoria mostra em qual reserva está e pode ser trazida",
+      "publishedAt": "2026-12-04T15:47:27.304Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.261",
+      "notes": "Reservas mostram quanto usou e quanto resta na semana e quanto usou hoje",
+      "publishedAt": "2026-12-04T15:45:52.026Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.260",
+      "notes": "Saldo igual ao banco (compra no crédito não sai duas vezes); com reservas ligadas todo gasto cai numa reserva; Com a economia de volta no Livre hoje",
+      "publishedAt": "2026-12-04T15:44:20.300Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.259",
+      "notes": "O app só pergunta se é dívida quando a compra é parcelada em 3 meses ou mais",
+      "publishedAt": "2026-12-03T20:58:44.848Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.258",
+      "notes": "Dívidas novas entram no Meu plano: marque 'Faz parte de uma dívida' no lançamento, e a Início pergunta quando aparece uma compra parcelada nova",
+      "publishedAt": "2026-12-03T20:56:45.203Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.257",
+      "notes": "Meu plano calcula sozinho quanto falta das dívidas parceladas e abate cada parcela paga",
+      "publishedAt": "2026-12-03T20:50:25.279Z",
+      "kind": "web"
+    },
+    {
+      "version": "1.1.256",
+      "notes": "Previsão da espera do salário agora aparece como uma frase simples embaixo do saldo",
+      "publishedAt": "2026-12-03T20:44:37.572Z",
+      "kind": "web"
+    }
+  ]
+}
