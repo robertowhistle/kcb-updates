@@ -1,22 +1,28 @@
 {
-  "version": "1.1.295",
-  "notes": "Tela Onde mais gastei redesenhada",
-  "publishedAt": "2026-12-09T23:49:58.517Z",
+  "version": "1.1.296",
+  "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis",
+  "publishedAt": "2026-12-10T09:31:28.792Z",
   "bundle": {
-    "file": "bundle-1.1.295.zip",
-    "sha256": "72898a1b193cac9c75fe65381095ae7352a1eb794b8844e6f5114406f56dcbcd",
-    "size": 6508499,
-    "minNativeCode": 19
+    "file": "bundle-1.1.296.zip",
+    "sha256": "7ee4f728d6cac5556d4ae6789f7b7917957f0401dd158543ade26c448d3c944f",
+    "size": 6510551,
+    "minNativeCode": 20
   },
   "apk": {
-    "file": "app-1.1.292.apk",
-    "sha256": "cd6ba9a085c9222568e64e53af8be3b3f6eab90882da01f3c938de5c720c8e40",
-    "size": 12755530,
-    "versionCode": 19,
-    "versionName": "1.1.292",
-    "notes": "O app agora se chama Dindin, com ícone novo"
+    "file": "app-1.1.296.apk",
+    "sha256": "28e8afa02b04b0b9d3d01ba465dfc716d1aa5fde867f682ffbddf7b2e1a9c108",
+    "size": 12758110,
+    "versionCode": 20,
+    "versionName": "1.1.296",
+    "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.296",
+      "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis",
+      "publishedAt": "2026-12-10T09:31:28.792Z",
+      "kind": "apk"
+    },
     {
       "version": "1.1.295",
       "notes": "Tela Onde mais gastei redesenhada",
@@ -249,12 +255,6 @@
       "version": "1.1.257",
       "notes": "Meu plano calcula sozinho quanto falta das dívidas parceladas e abate cada parcela paga",
       "publishedAt": "2026-12-03T20:50:25.279Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.256",
-      "notes": "Previsão da espera do salário agora aparece como uma frase simples embaixo do saldo",
-      "publishedAt": "2026-12-03T20:44:37.572Z",
       "kind": "web"
     }
   ]
