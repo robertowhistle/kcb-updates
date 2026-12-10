@@ -1,11 +1,11 @@
 {
-  "version": "1.1.296",
-  "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis",
-  "publishedAt": "2026-12-10T09:31:28.792Z",
+  "version": "1.1.297",
+  "notes": "Mapa de Lugares agora no modo claro; a lista de idas e voltas fica recolhida em Revisar viagens",
+  "publishedAt": "2026-12-10T20:30:46.668Z",
   "bundle": {
-    "file": "bundle-1.1.296.zip",
-    "sha256": "7ee4f728d6cac5556d4ae6789f7b7917957f0401dd158543ade26c448d3c944f",
-    "size": 6510551,
+    "file": "bundle-1.1.297.zip",
+    "sha256": "1daba510de1460f1659853b22f4e171c4a9d1d8a13ab553fbb7ec477b8f2ff0f",
+    "size": 6510204,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.297",
+      "notes": "Mapa de Lugares agora no modo claro; a lista de idas e voltas fica recolhida em Revisar viagens",
+      "publishedAt": "2026-12-10T20:30:46.668Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.296",
       "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis",
@@ -249,12 +255,6 @@
       "version": "1.1.258",
       "notes": "Dívidas novas entram no Meu plano: marque 'Faz parte de uma dívida' no lançamento, e a Início pergunta quando aparece uma compra parcelada nova",
       "publishedAt": "2026-12-03T20:56:45.203Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.257",
-      "notes": "Meu plano calcula sozinho quanto falta das dívidas parceladas e abate cada parcela paga",
-      "publishedAt": "2026-12-03T20:50:25.279Z",
       "kind": "web"
     }
   ]
