@@ -1,11 +1,11 @@
 {
-  "version": "1.1.297",
-  "notes": "Mapa de Lugares agora no modo claro; a lista de idas e voltas fica recolhida em Revisar viagens",
-  "publishedAt": "2026-12-10T20:30:46.668Z",
+  "version": "1.1.298",
+  "notes": "Casa e Trabalho: digite rua e número e o app acha o endereço no mapa; gastos de transporte não pedem mais o diário emocional",
+  "publishedAt": "2026-12-10T20:35:26.416Z",
   "bundle": {
-    "file": "bundle-1.1.297.zip",
-    "sha256": "1daba510de1460f1659853b22f4e171c4a9d1d8a13ab553fbb7ec477b8f2ff0f",
-    "size": 6510204,
+    "file": "bundle-1.1.298.zip",
+    "sha256": "362f9f951705c1510a2f390839588848516e1e04e5e82f9991be827517d089c8",
+    "size": 6512975,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.298",
+      "notes": "Casa e Trabalho: digite rua e número e o app acha o endereço no mapa; gastos de transporte não pedem mais o diário emocional",
+      "publishedAt": "2026-12-10T20:35:26.416Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.297",
       "notes": "Mapa de Lugares agora no modo claro; a lista de idas e voltas fica recolhida em Revisar viagens",
@@ -249,12 +255,6 @@
       "version": "1.1.259",
       "notes": "O app só pergunta se é dívida quando a compra é parcelada em 3 meses ou mais",
       "publishedAt": "2026-12-03T20:58:44.848Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.258",
-      "notes": "Dívidas novas entram no Meu plano: marque 'Faz parte de uma dívida' no lançamento, e a Início pergunta quando aparece uma compra parcelada nova",
-      "publishedAt": "2026-12-03T20:56:45.203Z",
       "kind": "web"
     }
   ]
