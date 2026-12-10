@@ -1,11 +1,11 @@
 {
-  "version": "1.1.298",
-  "notes": "Casa e Trabalho: digite rua e número e o app acha o endereço no mapa; gastos de transporte não pedem mais o diário emocional",
-  "publishedAt": "2026-12-10T20:35:26.416Z",
+  "version": "1.1.299",
+  "notes": "Semanas por reserva no calendário do Perfil agora abrem e fecham; a semana atual já vem aberta",
+  "publishedAt": "2026-12-10T20:41:27.887Z",
   "bundle": {
-    "file": "bundle-1.1.298.zip",
-    "sha256": "362f9f951705c1510a2f390839588848516e1e04e5e82f9991be827517d089c8",
-    "size": 6512975,
+    "file": "bundle-1.1.299.zip",
+    "sha256": "c3b47f3b6b41a8243bcb57a09ed67d9624e720b6af5457cbff8090003e94ea8a",
+    "size": 6511798,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.299",
+      "notes": "Semanas por reserva no calendário do Perfil agora abrem e fecham; a semana atual já vem aberta",
+      "publishedAt": "2026-12-10T20:41:27.887Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.298",
       "notes": "Casa e Trabalho: digite rua e número e o app acha o endereço no mapa; gastos de transporte não pedem mais o diário emocional",
@@ -249,12 +255,6 @@
       "version": "1.1.260",
       "notes": "Saldo igual ao banco (compra no crédito não sai duas vezes); com reservas ligadas todo gasto cai numa reserva; Com a economia de volta no Livre hoje",
       "publishedAt": "2026-12-04T15:44:20.300Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.259",
-      "notes": "O app só pergunta se é dívida quando a compra é parcelada em 3 meses ou mais",
-      "publishedAt": "2026-12-03T20:58:44.848Z",
       "kind": "web"
     }
   ]
