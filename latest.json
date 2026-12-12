@@ -1,11 +1,11 @@
 {
-  "version": "1.1.313",
-  "notes": "Home: o card Lugares deu lugar ao Ritmo das reservas (% e quanto ainda tem nas reservas)",
-  "publishedAt": "2026-12-12T19:40:59.603Z",
+  "version": "1.1.314",
+  "notes": "Home: card Gastos por categoria, só com o título e o gráfico das categorias do mês",
+  "publishedAt": "2026-12-12T19:43:33.774Z",
   "bundle": {
-    "file": "bundle-1.1.313.zip",
-    "sha256": "0252960b0ef9c67595ab660db0d6184244a60cb453ec5ca10ea194915c74150a",
-    "size": 6519653,
+    "file": "bundle-1.1.314.zip",
+    "sha256": "196cca07416c486f152a2d61949d9afabbb2e2feebf09057b17c21e228e4a918",
+    "size": 6519976,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.314",
+      "notes": "Home: card Gastos por categoria, só com o título e o gráfico das categorias do mês",
+      "publishedAt": "2026-12-12T19:43:33.774Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.313",
       "notes": "Home: o card Lugares deu lugar ao Ritmo das reservas (% e quanto ainda tem nas reservas)",
@@ -249,12 +255,6 @@
       "version": "1.1.275",
       "notes": "Na lista de compras, Conferir com a nota fiscal agora tem Foto do cupom: tire uma foto e a IA lê os itens, marca o que bate com a lista e corrige os preços. O PDF da NFC-e continua como opção.",
       "publishedAt": "2026-12-05T02:23:31.344Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.274",
-      "notes": "Despensa mais clara: Em casa é o que você anotou; os palpites do app ficam em Sugestões pelo seu histórico, cada um com Tenho em casa (anota a quantidade) e Pôr na lista.",
-      "publishedAt": "2026-12-05T02:18:08.829Z",
       "kind": "web"
     }
   ]
