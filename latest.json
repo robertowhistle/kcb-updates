@@ -1,11 +1,11 @@
 {
-  "version": "1.1.305",
-  "notes": "Gastos: títulos dos cards em destaque",
-  "publishedAt": "2026-12-12T19:04:08.462Z",
+  "version": "1.1.306",
+  "notes": "Semana nas reservas: toque numa reserva para ver os gastos da semana que formam a média",
+  "publishedAt": "2026-12-12T19:05:34.725Z",
   "bundle": {
-    "file": "bundle-1.1.305.zip",
-    "sha256": "0cee804200170fe8dd0d80cbbe1adbfc0b8d8653432fca70327fe246510eca33",
-    "size": 6515516,
+    "file": "bundle-1.1.306.zip",
+    "sha256": "e6f3570ac99b021c9b4c85cf81508e76ce760fc9c9a5da1716df13f602f8ed9d",
+    "size": 6513374,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.306",
+      "notes": "Semana nas reservas: toque numa reserva para ver os gastos da semana que formam a média",
+      "publishedAt": "2026-12-12T19:05:34.725Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.305",
       "notes": "Gastos: títulos dos cards em destaque",
@@ -249,12 +255,6 @@
       "version": "1.1.267",
       "notes": "Atalho da lista de compras na Início (no lugar da nota fiscal) e o % do ritmo das reservas agora se atualiza ao virar o dia e ao voltar para o app.",
       "publishedAt": "2026-12-05T01:22:53.170Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.266",
-      "notes": "IA lista todos os gastos de um dia, inclusive no crédito, e diz de qual reserva saiu cada um",
-      "publishedAt": "2026-12-04T21:09:03.082Z",
       "kind": "web"
     }
   ]
