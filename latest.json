@@ -1,11 +1,11 @@
 {
-  "version": "1.1.317",
-  "notes": "Home: atalho do Diário emocional (razão × emoção do mês) no lugar de Cartões; o resumo do diário abre no mês atual",
-  "publishedAt": "2026-12-12T19:52:18.602Z",
+  "version": "1.1.318",
+  "notes": "Cartões: a lista de faturas mostra só as pagas, a atual e a seguinte de cada cartão, separadas em Em aberto e Pagas, e começa fechada",
+  "publishedAt": "2026-12-12T19:54:16.688Z",
   "bundle": {
-    "file": "bundle-1.1.317.zip",
-    "sha256": "b902528f68b9693b693983d60b308394ba062e2cdd4bd8d0d156079768b18603",
-    "size": 6520500,
+    "file": "bundle-1.1.318.zip",
+    "sha256": "cf9689ecaf6bfa1940c0bbee8353eb735aec28ce03799b74a1d079259362b4eb",
+    "size": 6520998,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.318",
+      "notes": "Cartões: a lista de faturas mostra só as pagas, a atual e a seguinte de cada cartão, separadas em Em aberto e Pagas, e começa fechada",
+      "publishedAt": "2026-12-12T19:54:16.688Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.317",
       "notes": "Home: atalho do Diário emocional (razão × emoção do mês) no lugar de Cartões; o resumo do diário abre no mês atual",
@@ -250,12 +256,6 @@
       "notes": "Calendário mostra quanto passou ou economizou em cada reserva por semana; nova tela Onde mais gastei (local de cada gasto, casa e trabalho); Atividade recente com rolagem",
       "publishedAt": "2026-12-09T22:36:28.458Z",
       "kind": "apk"
-    },
-    {
-      "version": "1.1.278",
-      "notes": "Ícones redesenhados no menu do cupom fiscal: câmera, galeria e documento.",
-      "publishedAt": "2026-12-05T02:38:02.637Z",
-      "kind": "web"
     }
   ]
 }
