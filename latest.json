@@ -1,11 +1,11 @@
 {
-  "version": "1.1.318",
-  "notes": "Cartões: a lista de faturas mostra só as pagas, a atual e a seguinte de cada cartão, separadas em Em aberto e Pagas, e começa fechada",
-  "publishedAt": "2026-12-12T19:54:16.688Z",
+  "version": "1.1.319",
+  "notes": "Reservas de uso: a janela mostra os valores do mês atual de cada reserva e o total separado no mês",
+  "publishedAt": "2026-12-12T19:57:11.969Z",
   "bundle": {
-    "file": "bundle-1.1.318.zip",
-    "sha256": "cf9689ecaf6bfa1940c0bbee8353eb735aec28ce03799b74a1d079259362b4eb",
-    "size": 6520998,
+    "file": "bundle-1.1.319.zip",
+    "sha256": "94ccd1cee9c539bedefebb385ea1ba8850b2d24e542d43fba43c0040557fd094",
+    "size": 6521475,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.319",
+      "notes": "Reservas de uso: a janela mostra os valores do mês atual de cada reserva e o total separado no mês",
+      "publishedAt": "2026-12-12T19:57:11.969Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.318",
       "notes": "Cartões: a lista de faturas mostra só as pagas, a atual e a seguinte de cada cartão, separadas em Em aberto e Pagas, e começa fechada",
@@ -250,12 +256,6 @@
       "notes": "Reserva de uso com dias da semana (ex.: Transporte seg–sex); calendário do Perfil escuro; barra A recuperar nova; histórico mensal do consumo da IA",
       "publishedAt": "2026-12-09T22:44:29.470Z",
       "kind": "web"
-    },
-    {
-      "version": "1.1.279",
-      "notes": "Calendário mostra quanto passou ou economizou em cada reserva por semana; nova tela Onde mais gastei (local de cada gasto, casa e trabalho); Atividade recente com rolagem",
-      "publishedAt": "2026-12-09T22:36:28.458Z",
-      "kind": "apk"
     }
   ]
 }
