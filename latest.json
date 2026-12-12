@@ -1,11 +1,11 @@
 {
-  "version": "1.1.319",
-  "notes": "Reservas de uso: a janela mostra os valores do mês atual de cada reserva e o total separado no mês",
-  "publishedAt": "2026-12-12T19:57:11.969Z",
+  "version": "1.1.320",
+  "notes": "Período das reservas: escolha os dias deslizando e tocando, sem o calendário do sistema",
+  "publishedAt": "2026-12-12T20:00:12.040Z",
   "bundle": {
-    "file": "bundle-1.1.319.zip",
-    "sha256": "94ccd1cee9c539bedefebb385ea1ba8850b2d24e542d43fba43c0040557fd094",
-    "size": 6521475,
+    "file": "bundle-1.1.320.zip",
+    "sha256": "5a5ca4625d4a64fbbf3a0cef368e6ca74b2e0ca0e7b961cd2f79b326caa2fc16",
+    "size": 6522328,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.320",
+      "notes": "Período das reservas: escolha os dias deslizando e tocando, sem o calendário do sistema",
+      "publishedAt": "2026-12-12T20:00:12.040Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.319",
       "notes": "Reservas de uso: a janela mostra os valores do mês atual de cada reserva e o total separado no mês",
@@ -249,12 +255,6 @@
       "version": "1.1.281",
       "notes": "Espera do salário guarda o valor que você define; Investimentos abre sem pedir a digital",
       "publishedAt": "2026-12-09T22:47:39.056Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.280",
-      "notes": "Reserva de uso com dias da semana (ex.: Transporte seg–sex); calendário do Perfil escuro; barra A recuperar nova; histórico mensal do consumo da IA",
-      "publishedAt": "2026-12-09T22:44:29.470Z",
       "kind": "web"
     }
   ]
