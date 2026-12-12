@@ -1,11 +1,11 @@
 {
-  "version": "1.1.312",
-  "notes": "Reservas de uso: novo Período das reservas — escolha de que dia até que dia (pode ir até o mês seguinte, até o salário cair), com simulação de quanto dá por dia em cada reserva antes de ativar",
-  "publishedAt": "2026-12-12T19:31:06.029Z",
+  "version": "1.1.313",
+  "notes": "Home: o card Lugares deu lugar ao Ritmo das reservas (% e quanto ainda tem nas reservas)",
+  "publishedAt": "2026-12-12T19:40:59.603Z",
   "bundle": {
-    "file": "bundle-1.1.312.zip",
-    "sha256": "69aa2c3adb597d092b3051cf3360e419bc9e5f7ff19ae01ce96aac6ef8b51220",
-    "size": 6519984,
+    "file": "bundle-1.1.313.zip",
+    "sha256": "0252960b0ef9c67595ab660db0d6184244a60cb453ec5ca10ea194915c74150a",
+    "size": 6519653,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.313",
+      "notes": "Home: o card Lugares deu lugar ao Ritmo das reservas (% e quanto ainda tem nas reservas)",
+      "publishedAt": "2026-12-12T19:40:59.603Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.312",
       "notes": "Reservas de uso: novo Período das reservas — escolha de que dia até que dia (pode ir até o mês seguinte, até o salário cair), com simulação de quanto dá por dia em cada reserva antes de ativar",
@@ -249,12 +255,6 @@
       "version": "1.1.274",
       "notes": "Despensa mais clara: Em casa é o que você anotou; os palpites do app ficam em Sugestões pelo seu histórico, cada um com Tenho em casa (anota a quantidade) e Pôr na lista.",
       "publishedAt": "2026-12-05T02:18:08.829Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.273",
-      "notes": "Despensa com quantidade: anote o que tem em casa e use o − e o + (zerou, aparece como Acabou e vira atalho na lista). A IA, por texto ou voz, agora atualiza a despensa (acabou o leite, só tenho 2 cafés) e cria listas de compras com os itens, sempre pedindo sua confirmação.",
-      "publishedAt": "2026-12-05T02:05:13.982Z",
       "kind": "web"
     }
   ]
