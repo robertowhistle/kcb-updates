@@ -1,11 +1,11 @@
 {
-  "version": "1.1.311",
-  "notes": "Home: o card Recomendações da IA saiu",
-  "publishedAt": "2026-12-12T19:24:56.800Z",
+  "version": "1.1.312",
+  "notes": "Reservas de uso: novo Período das reservas — escolha de que dia até que dia (pode ir até o mês seguinte, até o salário cair), com simulação de quanto dá por dia em cada reserva antes de ativar",
+  "publishedAt": "2026-12-12T19:31:06.029Z",
   "bundle": {
-    "file": "bundle-1.1.311.zip",
-    "sha256": "bee50e338266e2cd1cce632aa73ca64b2bd4b8372dd7a0636b13b333fa5311ac",
-    "size": 6515436,
+    "file": "bundle-1.1.312.zip",
+    "sha256": "69aa2c3adb597d092b3051cf3360e419bc9e5f7ff19ae01ce96aac6ef8b51220",
+    "size": 6519984,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.312",
+      "notes": "Reservas de uso: novo Período das reservas — escolha de que dia até que dia (pode ir até o mês seguinte, até o salário cair), com simulação de quanto dá por dia em cada reserva antes de ativar",
+      "publishedAt": "2026-12-12T19:31:06.029Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.311",
       "notes": "Home: o card Recomendações da IA saiu",
@@ -249,12 +255,6 @@
       "version": "1.1.273",
       "notes": "Despensa com quantidade: anote o que tem em casa e use o − e o + (zerou, aparece como Acabou e vira atalho na lista). A IA, por texto ou voz, agora atualiza a despensa (acabou o leite, só tenho 2 cafés) e cria listas de compras com os itens, sempre pedindo sua confirmação.",
       "publishedAt": "2026-12-05T02:05:13.982Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.272",
-      "notes": "A lista de compras agora é só uma lista: em vez de Finalizar compra, o botão Concluído tira os itens marcados sem lançar gasto. O preço dos itens é opcional e a Despensa continua aprendendo com as listas concluídas.",
-      "publishedAt": "2026-12-05T01:57:50.987Z",
       "kind": "web"
     }
   ]
