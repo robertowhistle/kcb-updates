@@ -1,11 +1,11 @@
 {
-  "version": "1.1.309",
-  "notes": "Gastos: a comparação com o mês anterior agora usa o mesmo período (ex.: 1 a 12 de nov)",
-  "publishedAt": "2026-12-12T19:10:20.439Z",
+  "version": "1.1.310",
+  "notes": "Gastos sem ícone próprio (ex.: Despesas eventuais) agora mostram a logo do banco ou cartão em que foram feitos",
+  "publishedAt": "2026-12-12T19:13:46.659Z",
   "bundle": {
-    "file": "bundle-1.1.309.zip",
-    "sha256": "e12b62ae015ce46701ed778a839043ae6e4e527a655cc9a418e8da14ba72e50a",
-    "size": 6514609,
+    "file": "bundle-1.1.310.zip",
+    "sha256": "03adf32077526f86c9598fc4dc1338c1424ee8bf376759612a82dc1438cd0bf7",
+    "size": 6514250,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.310",
+      "notes": "Gastos sem ícone próprio (ex.: Despesas eventuais) agora mostram a logo do banco ou cartão em que foram feitos",
+      "publishedAt": "2026-12-12T19:13:46.659Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.309",
       "notes": "Gastos: a comparação com o mês anterior agora usa o mesmo período (ex.: 1 a 12 de nov)",
@@ -249,12 +255,6 @@
       "version": "1.1.271",
       "notes": "Despensa: cada item tem o menu Já tenho em casa (recomeça a contagem) e Não sugerir mais (esconde, com opção de trazer de volta). Compras ganhou uma descrição no topo e o card de reserva explica para que serve.",
       "publishedAt": "2026-12-05T01:53:48.878Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.270",
-      "notes": "Ajuste visual: a fileira Acabando em casa da lista de compras não mostra mais a barra de rolagem.",
-      "publishedAt": "2026-12-05T01:48:53.604Z",
       "kind": "web"
     }
   ]
