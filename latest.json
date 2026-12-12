@@ -1,11 +1,11 @@
 {
-  "version": "1.1.316",
-  "notes": "Home: o card Gastos por categoria agora mostra barras com as maiores categorias do mês",
-  "publishedAt": "2026-12-12T19:45:56.562Z",
+  "version": "1.1.317",
+  "notes": "Home: atalho do Diário emocional (razão × emoção do mês) no lugar de Cartões; o resumo do diário abre no mês atual",
+  "publishedAt": "2026-12-12T19:52:18.602Z",
   "bundle": {
-    "file": "bundle-1.1.316.zip",
-    "sha256": "68de826056c4bd9367553fed7370dd6d8546dcfbb95a8a3a8d421cecb0fa6b4b",
-    "size": 6519989,
+    "file": "bundle-1.1.317.zip",
+    "sha256": "b902528f68b9693b693983d60b308394ba062e2cdd4bd8d0d156079768b18603",
+    "size": 6520500,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.317",
+      "notes": "Home: atalho do Diário emocional (razão × emoção do mês) no lugar de Cartões; o resumo do diário abre no mês atual",
+      "publishedAt": "2026-12-12T19:52:18.602Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.316",
       "notes": "Home: o card Gastos por categoria agora mostra barras com as maiores categorias do mês",
@@ -249,12 +255,6 @@
       "version": "1.1.278",
       "notes": "Ícones redesenhados no menu do cupom fiscal: câmera, galeria e documento.",
       "publishedAt": "2026-12-05T02:38:02.637Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.277",
-      "notes": "O botão de cupom fiscal do lançamento ganhou ícone novo e abre um menu em círculo com Tirar foto, Galeria e PDF.",
-      "publishedAt": "2026-12-05T02:35:06.312Z",
       "kind": "web"
     }
   ]
