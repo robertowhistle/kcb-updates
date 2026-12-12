@@ -1,11 +1,11 @@
 {
-  "version": "1.1.300",
-  "notes": "Anuidade do cartão agora gera a fatura todo mês, mesmo sem compras",
-  "publishedAt": "2026-12-12T18:09:54.607Z",
+  "version": "1.1.301",
+  "notes": "Tela de Gastos nova: gráfico de rosca com as categorias (toque numa fatia para ver o detalhe) e lista mais limpa",
+  "publishedAt": "2026-12-12T18:23:50.998Z",
   "bundle": {
-    "file": "bundle-1.1.300.zip",
-    "sha256": "c19223d454abc46f2e4890a3816172adbf384202a3ada74199fea2ad0e2eae6b",
-    "size": 6514006,
+    "file": "bundle-1.1.301.zip",
+    "sha256": "c4981b83d11d8f494c04ac85c4d8dab48dba9d5b29e221fa99975d13e2a0183e",
+    "size": 6512695,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.301",
+      "notes": "Tela de Gastos nova: gráfico de rosca com as categorias (toque numa fatia para ver o detalhe) e lista mais limpa",
+      "publishedAt": "2026-12-12T18:23:50.998Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.300",
       "notes": "Anuidade do cartão agora gera a fatura todo mês, mesmo sem compras",
@@ -249,12 +255,6 @@
       "version": "1.1.262",
       "notes": "Reservas mostram qual semana do mês; ao editar uma reserva, cada categoria mostra em qual reserva está e pode ser trazida",
       "publishedAt": "2026-12-04T15:47:27.304Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.261",
-      "notes": "Reservas mostram quanto usou e quanto resta na semana e quanto usou hoje",
-      "publishedAt": "2026-12-04T15:45:52.026Z",
       "kind": "web"
     }
   ]
