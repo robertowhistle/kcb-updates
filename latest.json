@@ -1,11 +1,11 @@
 {
-  "version": "1.1.320",
-  "notes": "Período das reservas: escolha os dias deslizando e tocando, sem o calendário do sistema",
-  "publishedAt": "2026-12-12T20:00:12.040Z",
+  "version": "1.1.321",
+  "notes": "Reservas de uso: escolha se as reservas ligam sozinhas quando o salário cai ou na mão, com botão para ligar e pausar",
+  "publishedAt": "2026-12-12T20:06:22.992Z",
   "bundle": {
-    "file": "bundle-1.1.320.zip",
-    "sha256": "5a5ca4625d4a64fbbf3a0cef368e6ca74b2e0ca0e7b961cd2f79b326caa2fc16",
-    "size": 6522328,
+    "file": "bundle-1.1.321.zip",
+    "sha256": "e4a7cd26cae27363c3d0b5ba4b72b6eb2f566d4051675e61b6506ec6f9d1db89",
+    "size": 6522051,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.321",
+      "notes": "Reservas de uso: escolha se as reservas ligam sozinhas quando o salário cai ou na mão, com botão para ligar e pausar",
+      "publishedAt": "2026-12-12T20:06:22.992Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.320",
       "notes": "Período das reservas: escolha os dias deslizando e tocando, sem o calendário do sistema",
@@ -249,12 +255,6 @@
       "version": "1.1.282",
       "notes": "Recomendações da IA mostram um resumo da sua semana com alerta ou parabéns e um mini plano",
       "publishedAt": "2026-12-09T22:50:53.229Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.281",
-      "notes": "Espera do salário guarda o valor que você define; Investimentos abre sem pedir a digital",
-      "publishedAt": "2026-12-09T22:47:39.056Z",
       "kind": "web"
     }
   ]
