@@ -1,11 +1,11 @@
 {
-  "version": "1.1.302",
-  "notes": "Gastos: média por dia da semana nas reservas (com a meta) e alertas em pílulas coloridas",
-  "publishedAt": "2026-12-12T18:27:20.370Z",
+  "version": "1.1.303",
+  "notes": "Semana nas reservas agora mostra a média por dia de cada reserva separada, com a meta de cada uma",
+  "publishedAt": "2026-12-12T18:28:25.967Z",
   "bundle": {
-    "file": "bundle-1.1.302.zip",
-    "sha256": "29f765148e9a8ccc6f78dc9e147fed2398fee35e7f3dff1760c0d0c77bf52f95",
-    "size": 6513421,
+    "file": "bundle-1.1.303.zip",
+    "sha256": "4c2d68cf2edf68cdc683e4ec98fe8a1f33e4bcf47d676834fe8b53dc0514e695",
+    "size": 6514151,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.303",
+      "notes": "Semana nas reservas agora mostra a média por dia de cada reserva separada, com a meta de cada uma",
+      "publishedAt": "2026-12-12T18:28:25.967Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.302",
       "notes": "Gastos: média por dia da semana nas reservas (com a meta) e alertas em pílulas coloridas",
@@ -249,12 +255,6 @@
       "version": "1.1.264",
       "notes": "Calendário do perfil mostra quanto você economizou (ou passou) em cada dia e no mês",
       "publishedAt": "2026-12-04T15:59:53.430Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.263",
-      "notes": "Editar uma reserva não troca mais o valor do mês sem você mexer nele",
-      "publishedAt": "2026-12-04T15:55:24.845Z",
       "kind": "web"
     }
   ]
