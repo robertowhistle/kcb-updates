@@ -1,11 +1,11 @@
 {
-  "version": "1.1.303",
-  "notes": "Semana nas reservas agora mostra a média por dia de cada reserva separada, com a meta de cada uma",
-  "publishedAt": "2026-12-12T18:28:25.967Z",
+  "version": "1.1.304",
+  "notes": "Gastos: novo card Transporte no mês, separando ida e volta do trabalho das outras corridas",
+  "publishedAt": "2026-12-12T19:02:24.396Z",
   "bundle": {
-    "file": "bundle-1.1.303.zip",
-    "sha256": "4c2d68cf2edf68cdc683e4ec98fe8a1f33e4bcf47d676834fe8b53dc0514e695",
-    "size": 6514151,
+    "file": "bundle-1.1.304.zip",
+    "sha256": "58d4e3965a4450e79fa88232dd729f9df735052ce7bdd80e8f986022d916978a",
+    "size": 6513917,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.304",
+      "notes": "Gastos: novo card Transporte no mês, separando ida e volta do trabalho das outras corridas",
+      "publishedAt": "2026-12-12T19:02:24.396Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.303",
       "notes": "Semana nas reservas agora mostra a média por dia de cada reserva separada, com a meta de cada uma",
@@ -249,12 +255,6 @@
       "version": "1.1.265",
       "notes": "Só Pix e débito saem das reservas; compras no crédito não pesam no Livre de hoje",
       "publishedAt": "2026-12-04T20:47:30.340Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.264",
-      "notes": "Calendário do perfil mostra quanto você economizou (ou passou) em cada dia e no mês",
-      "publishedAt": "2026-12-04T15:59:53.430Z",
       "kind": "web"
     }
   ]
