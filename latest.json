@@ -1,11 +1,11 @@
 {
-  "version": "1.1.301",
-  "notes": "Tela de Gastos nova: gráfico de rosca com as categorias (toque numa fatia para ver o detalhe) e lista mais limpa",
-  "publishedAt": "2026-12-12T18:23:50.998Z",
+  "version": "1.1.302",
+  "notes": "Gastos: média por dia da semana nas reservas (com a meta) e alertas em pílulas coloridas",
+  "publishedAt": "2026-12-12T18:27:20.370Z",
   "bundle": {
-    "file": "bundle-1.1.301.zip",
-    "sha256": "c4981b83d11d8f494c04ac85c4d8dab48dba9d5b29e221fa99975d13e2a0183e",
-    "size": 6512695,
+    "file": "bundle-1.1.302.zip",
+    "sha256": "29f765148e9a8ccc6f78dc9e147fed2398fee35e7f3dff1760c0d0c77bf52f95",
+    "size": 6513421,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.302",
+      "notes": "Gastos: média por dia da semana nas reservas (com a meta) e alertas em pílulas coloridas",
+      "publishedAt": "2026-12-12T18:27:20.370Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.301",
       "notes": "Tela de Gastos nova: gráfico de rosca com as categorias (toque numa fatia para ver o detalhe) e lista mais limpa",
@@ -249,12 +255,6 @@
       "version": "1.1.263",
       "notes": "Editar uma reserva não troca mais o valor do mês sem você mexer nele",
       "publishedAt": "2026-12-04T15:55:24.845Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.262",
-      "notes": "Reservas mostram qual semana do mês; ao editar uma reserva, cada categoria mostra em qual reserva está e pode ser trazida",
-      "publishedAt": "2026-12-04T15:47:27.304Z",
       "kind": "web"
     }
   ]
