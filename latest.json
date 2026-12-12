@@ -1,11 +1,11 @@
 {
-  "version": "1.1.315",
-  "notes": "Home: o card Ritmo das reservas mostra uma frase de incentivo conforme você está indo",
-  "publishedAt": "2026-12-12T19:44:56.572Z",
+  "version": "1.1.316",
+  "notes": "Home: o card Gastos por categoria agora mostra barras com as maiores categorias do mês",
+  "publishedAt": "2026-12-12T19:45:56.562Z",
   "bundle": {
-    "file": "bundle-1.1.315.zip",
-    "sha256": "c18b5a9682c86611e65e18a174a1d887c2b76c62c128bfe16e82b96cbb85d9c3",
-    "size": 6520331,
+    "file": "bundle-1.1.316.zip",
+    "sha256": "68de826056c4bd9367553fed7370dd6d8546dcfbb95a8a3a8d421cecb0fa6b4b",
+    "size": 6519989,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.316",
+      "notes": "Home: o card Gastos por categoria agora mostra barras com as maiores categorias do mês",
+      "publishedAt": "2026-12-12T19:45:56.562Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.315",
       "notes": "Home: o card Ritmo das reservas mostra uma frase de incentivo conforme você está indo",
@@ -249,12 +255,6 @@
       "version": "1.1.277",
       "notes": "O botão de cupom fiscal do lançamento ganhou ícone novo e abre um menu em círculo com Tirar foto, Galeria e PDF.",
       "publishedAt": "2026-12-05T02:35:06.312Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.276",
-      "notes": "No lançamento, o botão de cupom fiscal agora oferece Tirar foto, Da galeria ou PDF da nota. Pela foto, a IA lê os itens, o total e a loja e preenche o lançamento para você conferir.",
-      "publishedAt": "2026-12-05T02:31:43.579Z",
       "kind": "web"
     }
   ]
