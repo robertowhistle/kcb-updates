@@ -1,11 +1,11 @@
 {
-  "version": "1.1.307",
-  "notes": "Gastos: os alertas saíram da tela",
-  "publishedAt": "2026-12-12T19:08:00.971Z",
+  "version": "1.1.308",
+  "notes": "Gastos: saiu a média por dia do mês inteiro",
+  "publishedAt": "2026-12-12T19:09:15.872Z",
   "bundle": {
-    "file": "bundle-1.1.307.zip",
-    "sha256": "755da9820d7ad160fe78aa8f9b70ac7292eb0e1cc7daef459082e0876e3c85d6",
-    "size": 6515575,
+    "file": "bundle-1.1.308.zip",
+    "sha256": "c0e41b57f2c6dbfae94c9ea3a018ca1e487be46a68622818fdec2f7e35aeab9d",
+    "size": 6514957,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.308",
+      "notes": "Gastos: saiu a média por dia do mês inteiro",
+      "publishedAt": "2026-12-12T19:09:15.872Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.307",
       "notes": "Gastos: os alertas saíram da tela",
@@ -249,12 +255,6 @@
       "version": "1.1.269",
       "notes": "Compras ganhou a aba Despensa, que avisa o que deve estar acabando em casa pelo seu histórico; dá para adicionar vários itens de uma vez escrevendo ou falando (ex.: 2kg arroz, leite, 6 ovos); e o botão Conferir com a nota fiscal lê o PDF da NFC-e, marca os itens da lista e corrige os preços.",
       "publishedAt": "2026-12-05T01:44:00.273Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.268",
-      "notes": "Compras em tela cheia com novo visual; a lista mostra quanto sobra na reserva e já lança a compra nela; itens comprados antes vêm com o último preço e a dica do mercado mais barato; e o card Mais barato no... simula a lista em cada mercado.",
-      "publishedAt": "2026-12-05T01:34:23.147Z",
       "kind": "web"
     }
   ]
