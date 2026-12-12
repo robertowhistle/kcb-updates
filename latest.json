@@ -1,11 +1,11 @@
 {
-  "version": "1.1.314",
-  "notes": "Home: card Gastos por categoria, só com o título e o gráfico das categorias do mês",
-  "publishedAt": "2026-12-12T19:43:33.774Z",
+  "version": "1.1.315",
+  "notes": "Home: o card Ritmo das reservas mostra uma frase de incentivo conforme você está indo",
+  "publishedAt": "2026-12-12T19:44:56.572Z",
   "bundle": {
-    "file": "bundle-1.1.314.zip",
-    "sha256": "196cca07416c486f152a2d61949d9afabbb2e2feebf09057b17c21e228e4a918",
-    "size": 6519976,
+    "file": "bundle-1.1.315.zip",
+    "sha256": "c18b5a9682c86611e65e18a174a1d887c2b76c62c128bfe16e82b96cbb85d9c3",
+    "size": 6520331,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.315",
+      "notes": "Home: o card Ritmo das reservas mostra uma frase de incentivo conforme você está indo",
+      "publishedAt": "2026-12-12T19:44:56.572Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.314",
       "notes": "Home: card Gastos por categoria, só com o título e o gráfico das categorias do mês",
@@ -249,12 +255,6 @@
       "version": "1.1.276",
       "notes": "No lançamento, o botão de cupom fiscal agora oferece Tirar foto, Da galeria ou PDF da nota. Pela foto, a IA lê os itens, o total e a loja e preenche o lançamento para você conferir.",
       "publishedAt": "2026-12-05T02:31:43.579Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.275",
-      "notes": "Na lista de compras, Conferir com a nota fiscal agora tem Foto do cupom: tire uma foto e a IA lê os itens, marca o que bate com a lista e corrige os preços. O PDF da NFC-e continua como opção.",
-      "publishedAt": "2026-12-05T02:23:31.344Z",
       "kind": "web"
     }
   ]
