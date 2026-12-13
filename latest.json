@@ -1,11 +1,11 @@
 {
-  "version": "1.1.328",
-  "notes": "Login: o cartão do formulário voltou a ter o fundo escuro e o espaçamento certos",
-  "publishedAt": "2026-12-13T12:47:52.505Z",
+  "version": "1.1.329",
+  "notes": "Início: barras desta semana em branco no gráfico Esta semana",
+  "publishedAt": "2026-12-13T12:50:39.802Z",
   "bundle": {
-    "file": "bundle-1.1.328.zip",
-    "sha256": "fb636556057a5bb670cb2a9379d4973b7394f7ddbf7a6468351c863d582a711a",
-    "size": 6524565,
+    "file": "bundle-1.1.329.zip",
+    "sha256": "8bf6abdc8eed022b1b19f69db5bd0d2c3fb0c0a8971320d59d183980aa13349a",
+    "size": 6524459,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.329",
+      "notes": "Início: barras desta semana em branco no gráfico Esta semana",
+      "publishedAt": "2026-12-13T12:50:39.802Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.328",
       "notes": "Login: o cartão do formulário voltou a ter o fundo escuro e o espaçamento certos",
@@ -249,12 +255,6 @@
       "version": "1.1.290",
       "notes": "Novo: ida e volta do trabalho (Perfil > Onde mais gastei) com horários, confirmação pelo GPS e médias por dia, semana e mês. Resumo da IA fala só das reservas de uso",
       "publishedAt": "2026-12-09T23:24:26.511Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.289",
-      "notes": "Janela Reservas de uso mais enxuta",
-      "publishedAt": "2026-12-09T23:10:52.328Z",
       "kind": "web"
     }
   ]
