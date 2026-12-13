@@ -1,11 +1,11 @@
 {
-  "version": "1.1.327",
-  "notes": "Início: arco do card de categorias maior",
-  "publishedAt": "2026-12-13T12:44:51.677Z",
+  "version": "1.1.328",
+  "notes": "Login: o cartão do formulário voltou a ter o fundo escuro e o espaçamento certos",
+  "publishedAt": "2026-12-13T12:47:52.505Z",
   "bundle": {
-    "file": "bundle-1.1.327.zip",
-    "sha256": "e378b38622fd0ed62ffebc9b46b4b537ff93a9fcae0fa6f14054e5d2cd657ee4",
-    "size": 6523997,
+    "file": "bundle-1.1.328.zip",
+    "sha256": "fb636556057a5bb670cb2a9379d4973b7394f7ddbf7a6468351c863d582a711a",
+    "size": 6524565,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.328",
+      "notes": "Login: o cartão do formulário voltou a ter o fundo escuro e o espaçamento certos",
+      "publishedAt": "2026-12-13T12:47:52.505Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.327",
       "notes": "Início: arco do card de categorias maior",
@@ -249,12 +255,6 @@
       "version": "1.1.289",
       "notes": "Janela Reservas de uso mais enxuta",
       "publishedAt": "2026-12-09T23:10:52.328Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.288",
-      "notes": "Card Gastos mais limpo",
-      "publishedAt": "2026-12-09T23:08:23.401Z",
       "kind": "web"
     }
   ]
