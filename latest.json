@@ -1,11 +1,11 @@
 {
-  "version": "1.1.323",
-  "notes": "Início: novo bloco Esta semana, com o gasto de cada dia de segunda a domingo e o dia mais pesado",
-  "publishedAt": "2026-12-13T12:26:30.882Z",
+  "version": "1.1.324",
+  "notes": "Início: o card de categorias agora mostra num arco quanto a maior categoria pesa no mês e compara com o mês anterior",
+  "publishedAt": "2026-12-13T12:33:25.153Z",
   "bundle": {
-    "file": "bundle-1.1.323.zip",
-    "sha256": "44aede85ac30fdbe1e9366512ea7c0d3c65ac6728ad85b7b69d8024377043a16",
-    "size": 6523976,
+    "file": "bundle-1.1.324.zip",
+    "sha256": "1b4201cf379e9bf1a77cfdbb58e14a4def36446396d5623e2e7fba495f1ff55f",
+    "size": 6523586,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.324",
+      "notes": "Início: o card de categorias agora mostra num arco quanto a maior categoria pesa no mês e compara com o mês anterior",
+      "publishedAt": "2026-12-13T12:33:25.153Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.323",
       "notes": "Início: novo bloco Esta semana, com o gasto de cada dia de segunda a domingo e o dia mais pesado",
@@ -249,12 +255,6 @@
       "version": "1.1.285",
       "notes": "Resumo da semana nas Recomendações da IA mais completo: quais reservas passaram, o que pesou, o que ficou fora delas e quanto gastar por dia até sábado",
       "publishedAt": "2026-12-09T23:01:02.026Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.284",
-      "notes": "Barra do A recuperar mais limpa",
-      "publishedAt": "2026-12-09T22:56:01.259Z",
       "kind": "web"
     }
   ]
