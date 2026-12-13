@@ -1,11 +1,11 @@
 {
-  "version": "1.1.325",
-  "notes": "Início: o gráfico Esta semana agora mostra cada dia ao lado do mesmo dia da semana passada, com o total e a variação",
-  "publishedAt": "2026-12-13T12:37:12.779Z",
+  "version": "1.1.326",
+  "notes": "Início: Diário emocional com cores mais vivas (branco e laranja) e a porcentagem de razão e emoção",
+  "publishedAt": "2026-12-13T12:41:10.087Z",
   "bundle": {
-    "file": "bundle-1.1.325.zip",
-    "sha256": "7609c5e0761b0bbd6c5d93b791a0d2d813ab941c70a4c7e8cca3f4cddd7bf606",
-    "size": 6523771,
+    "file": "bundle-1.1.326.zip",
+    "sha256": "3093a37222c8364b35fa30cebb8add1c545b81392708ea24a452b1caa283e4fb",
+    "size": 6523867,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.326",
+      "notes": "Início: Diário emocional com cores mais vivas (branco e laranja) e a porcentagem de razão e emoção",
+      "publishedAt": "2026-12-13T12:41:10.087Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.325",
       "notes": "Início: o gráfico Esta semana agora mostra cada dia ao lado do mesmo dia da semana passada, com o total e a variação",
@@ -249,12 +255,6 @@
       "version": "1.1.287",
       "notes": "Atividade recente rola com o dedo, sem barra",
       "publishedAt": "2026-12-09T23:04:54.517Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.286",
-      "notes": "Card Gastos da Início explica melhor os valores",
-      "publishedAt": "2026-12-09T23:02:56.826Z",
       "kind": "web"
     }
   ]
