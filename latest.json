@@ -1,11 +1,11 @@
 {
-  "version": "1.1.334",
-  "notes": "Início: régua do dia abaixo do saldo, com quanto está livre hoje, quanto já usou e quanto vira amanhã",
-  "publishedAt": "2026-12-13T13:23:48.506Z",
+  "version": "1.1.335",
+  "notes": "Início: a Espera do salário agora fica recolhida; toque no título para ver a previsão",
+  "publishedAt": "2026-12-13T13:25:25.053Z",
   "bundle": {
-    "file": "bundle-1.1.334.zip",
-    "sha256": "035d85034949e5762a111bc3056417cb85e58757356dad502c95de51153f44bc",
-    "size": 6526185,
+    "file": "bundle-1.1.335.zip",
+    "sha256": "ca6e3ea9ce60e2e9a03ef7effa71008b43f52cce025a04d129ea64c14c259a37",
+    "size": 6526281,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.335",
+      "notes": "Início: a Espera do salário agora fica recolhida; toque no título para ver a previsão",
+      "publishedAt": "2026-12-13T13:25:25.053Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.334",
       "notes": "Início: régua do dia abaixo do saldo, com quanto está livre hoje, quanto já usou e quanto vira amanhã",
@@ -250,12 +256,6 @@
       "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis",
       "publishedAt": "2026-12-10T09:31:28.792Z",
       "kind": "apk"
-    },
-    {
-      "version": "1.1.295",
-      "notes": "Tela Onde mais gastei redesenhada",
-      "publishedAt": "2026-12-09T23:49:58.517Z",
-      "kind": "web"
     }
   ]
 }
