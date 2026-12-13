@@ -1,11 +1,11 @@
 {
-  "version": "1.1.324",
-  "notes": "Início: o card de categorias agora mostra num arco quanto a maior categoria pesa no mês e compara com o mês anterior",
-  "publishedAt": "2026-12-13T12:33:25.153Z",
+  "version": "1.1.325",
+  "notes": "Início: o gráfico Esta semana agora mostra cada dia ao lado do mesmo dia da semana passada, com o total e a variação",
+  "publishedAt": "2026-12-13T12:37:12.779Z",
   "bundle": {
-    "file": "bundle-1.1.324.zip",
-    "sha256": "1b4201cf379e9bf1a77cfdbb58e14a4def36446396d5623e2e7fba495f1ff55f",
-    "size": 6523586,
+    "file": "bundle-1.1.325.zip",
+    "sha256": "7609c5e0761b0bbd6c5d93b791a0d2d813ab941c70a4c7e8cca3f4cddd7bf606",
+    "size": 6523771,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.325",
+      "notes": "Início: o gráfico Esta semana agora mostra cada dia ao lado do mesmo dia da semana passada, com o total e a variação",
+      "publishedAt": "2026-12-13T12:37:12.779Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.324",
       "notes": "Início: o card de categorias agora mostra num arco quanto a maior categoria pesa no mês e compara com o mês anterior",
@@ -249,12 +255,6 @@
       "version": "1.1.286",
       "notes": "Card Gastos da Início explica melhor os valores",
       "publishedAt": "2026-12-09T23:02:56.826Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.285",
-      "notes": "Resumo da semana nas Recomendações da IA mais completo: quais reservas passaram, o que pesou, o que ficou fora delas e quanto gastar por dia até sábado",
-      "publishedAt": "2026-12-09T23:01:02.026Z",
       "kind": "web"
     }
   ]
