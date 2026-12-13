@@ -1,11 +1,11 @@
 {
-  "version": "1.1.332",
-  "notes": "Diário emocional: novo botão Refazer pulados, que traz de volta para a fila as compras que você pulou nos últimos 30 dias",
-  "publishedAt": "2026-12-13T13:12:41.919Z",
+  "version": "1.1.333",
+  "notes": "Diário emocional: o card abre o resumo direto, e o Refazer pulados fica no topo do resumo",
+  "publishedAt": "2026-12-13T13:19:20.787Z",
   "bundle": {
-    "file": "bundle-1.1.332.zip",
-    "sha256": "89303a090dfd00576a42e1cd890f603dc083826d2f66da2203d99a40876ad7f9",
-    "size": 6525847,
+    "file": "bundle-1.1.333.zip",
+    "sha256": "eddefc9912e05e9f646dcce78f570cf4618ad1e550257b3fecafb30445524e4f",
+    "size": 6525390,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.333",
+      "notes": "Diário emocional: o card abre o resumo direto, e o Refazer pulados fica no topo do resumo",
+      "publishedAt": "2026-12-13T13:19:20.787Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.332",
       "notes": "Diário emocional: novo botão Refazer pulados, que traz de volta para a fila as compras que você pulou nos últimos 30 dias",
@@ -249,12 +255,6 @@
       "version": "1.1.294",
       "notes": "Botões de Onde mais gastei voltam a mostrar o texto",
       "publishedAt": "2026-12-09T23:45:37.458Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.293",
-      "notes": "A IA agora se chama Dindin IA",
-      "publishedAt": "2026-12-09T23:39:42.489Z",
       "kind": "web"
     }
   ]
