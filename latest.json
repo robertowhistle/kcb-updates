@@ -1,11 +1,11 @@
 {
-  "version": "1.1.322",
-  "notes": "Lançamentos: a linha Falta pagar saiu do lançamento da fatura",
-  "publishedAt": "2026-12-12T20:20:32.921Z",
+  "version": "1.1.323",
+  "notes": "Início: novo bloco Esta semana, com o gasto de cada dia de segunda a domingo e o dia mais pesado",
+  "publishedAt": "2026-12-13T12:26:30.882Z",
   "bundle": {
-    "file": "bundle-1.1.322.zip",
-    "sha256": "5dd97745f5489f6e0b0f67f0137be3ee1c9295df70ce3288281376e2f6bc8909",
-    "size": 6521606,
+    "file": "bundle-1.1.323.zip",
+    "sha256": "44aede85ac30fdbe1e9366512ea7c0d3c65ac6728ad85b7b69d8024377043a16",
+    "size": 6523976,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.323",
+      "notes": "Início: novo bloco Esta semana, com o gasto de cada dia de segunda a domingo e o dia mais pesado",
+      "publishedAt": "2026-12-13T12:26:30.882Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.322",
       "notes": "Lançamentos: a linha Falta pagar saiu do lançamento da fatura",
@@ -249,12 +255,6 @@
       "version": "1.1.284",
       "notes": "Barra do A recuperar mais limpa",
       "publishedAt": "2026-12-09T22:56:01.259Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.283",
-      "notes": "Indicador do ritmo das reservas na Início com visual novo",
-      "publishedAt": "2026-12-09T22:52:31.692Z",
       "kind": "web"
     }
   ]
