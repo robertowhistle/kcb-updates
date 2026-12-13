@@ -1,11 +1,11 @@
 {
-  "version": "1.1.331",
-  "notes": "Início: toque num dia do gráfico Esta semana para ver o que você registrou nele",
-  "publishedAt": "2026-12-13T12:55:26.440Z",
+  "version": "1.1.332",
+  "notes": "Diário emocional: novo botão Refazer pulados, que traz de volta para a fila as compras que você pulou nos últimos 30 dias",
+  "publishedAt": "2026-12-13T13:12:41.919Z",
   "bundle": {
-    "file": "bundle-1.1.331.zip",
-    "sha256": "72db49be0f38f710e1930e8a3f61d8fb10555413d43e8647916fe5a76230f559",
-    "size": 6524710,
+    "file": "bundle-1.1.332.zip",
+    "sha256": "89303a090dfd00576a42e1cd890f603dc083826d2f66da2203d99a40876ad7f9",
+    "size": 6525847,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.332",
+      "notes": "Diário emocional: novo botão Refazer pulados, que traz de volta para a fila as compras que você pulou nos últimos 30 dias",
+      "publishedAt": "2026-12-13T13:12:41.919Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.331",
       "notes": "Início: toque num dia do gráfico Esta semana para ver o que você registrou nele",
@@ -250,12 +256,6 @@
       "notes": "A IA agora se chama Dindin IA",
       "publishedAt": "2026-12-09T23:39:42.489Z",
       "kind": "web"
-    },
-    {
-      "version": "1.1.292",
-      "notes": "O app agora se chama Dindin, com ícone novo",
-      "publishedAt": "2026-12-09T23:34:21.069Z",
-      "kind": "apk"
     }
   ]
 }
