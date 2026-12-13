@@ -1,11 +1,11 @@
 {
-  "version": "1.1.330",
-  "notes": "Início: o card de categorias virou uma grade de quadradinhos, cada um valendo 2% do gasto do mês",
-  "publishedAt": "2026-12-13T12:53:23.901Z",
+  "version": "1.1.331",
+  "notes": "Início: toque num dia do gráfico Esta semana para ver o que você registrou nele",
+  "publishedAt": "2026-12-13T12:55:26.440Z",
   "bundle": {
-    "file": "bundle-1.1.330.zip",
-    "sha256": "2d7b0ec60f6a5d171c71984e5984a6d3c67e636d5ce34f18e7586530339bf57e",
-    "size": 6524097,
+    "file": "bundle-1.1.331.zip",
+    "sha256": "72db49be0f38f710e1930e8a3f61d8fb10555413d43e8647916fe5a76230f559",
+    "size": 6524710,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.331",
+      "notes": "Início: toque num dia do gráfico Esta semana para ver o que você registrou nele",
+      "publishedAt": "2026-12-13T12:55:26.440Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.330",
       "notes": "Início: o card de categorias virou uma grade de quadradinhos, cada um valendo 2% do gasto do mês",
@@ -249,12 +255,6 @@
       "version": "1.1.292",
       "notes": "O app agora se chama Dindin, com ícone novo",
       "publishedAt": "2026-12-09T23:34:21.069Z",
-      "kind": "apk"
-    },
-    {
-      "version": "1.1.291",
-      "notes": "Dica do dia: no máximo uma notificação, 1 h antes de sair — sugere ir/voltar a pé quando o tempo está bom e avisa chuva no trajeto",
-      "publishedAt": "2026-12-09T23:30:09.097Z",
       "kind": "apk"
     }
   ]
