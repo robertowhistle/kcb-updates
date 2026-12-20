@@ -1,11 +1,11 @@
 {
-  "version": "1.1.341",
-  "notes": "A tela não pisca mais quando chegam registros novos nem quando aparece o aviso de atualização",
-  "publishedAt": "2026-12-20T23:41:36.739Z",
+  "version": "1.1.342",
+  "notes": "Os números não recontam mais quando você volta para o app",
+  "publishedAt": "2026-12-20T23:43:43.716Z",
   "bundle": {
-    "file": "bundle-1.1.341.zip",
-    "sha256": "e00d2e0482a9a7cec7b7e90294d2786fdf5d38b6706946b83e6d22b62cc19eac",
-    "size": 6529470,
+    "file": "bundle-1.1.342.zip",
+    "sha256": "ff4dbe89e6e2beb86c703204121db07b0e2831ffb835c0b54da9053351a14783",
+    "size": 6529415,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.342",
+      "notes": "Os números não recontam mais quando você volta para o app",
+      "publishedAt": "2026-12-20T23:43:43.716Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.341",
       "notes": "A tela não pisca mais quando chegam registros novos nem quando aparece o aviso de atualização",
@@ -249,12 +255,6 @@
       "version": "1.1.303",
       "notes": "Semana nas reservas agora mostra a média por dia de cada reserva separada, com a meta de cada uma",
       "publishedAt": "2026-12-12T18:28:25.967Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.302",
-      "notes": "Gastos: média por dia da semana nas reservas (com a meta) e alertas em pílulas coloridas",
-      "publishedAt": "2026-12-12T18:27:20.370Z",
       "kind": "web"
     }
   ]
