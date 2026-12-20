@@ -1,11 +1,11 @@
 {
-  "version": "1.1.336",
-  "notes": "Reservas: quando Transporte ou Mercado zera, o que passar sai de Despesas Eventuais, com aviso no card",
-  "publishedAt": "2026-12-20T22:56:29.016Z",
+  "version": "1.1.337",
+  "notes": "Transações: Contas do mês agora fica recolhida; toque para abrir",
+  "publishedAt": "2026-12-20T23:11:11.501Z",
   "bundle": {
-    "file": "bundle-1.1.336.zip",
-    "sha256": "664d5e5301f60cae30d16874569e30d2c07bf04d0d45b47c2d0efe7f044d21e0",
-    "size": 6526907,
+    "file": "bundle-1.1.337.zip",
+    "sha256": "79ff31a78c9d70afebb5d5e22fcbfb8d3f184d4b55fbd1b7879e14a45187eb95",
+    "size": 6526525,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.337",
+      "notes": "Transações: Contas do mês agora fica recolhida; toque para abrir",
+      "publishedAt": "2026-12-20T23:11:11.501Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.336",
       "notes": "Reservas: quando Transporte ou Mercado zera, o que passar sai de Despesas Eventuais, com aviso no card",
@@ -249,12 +255,6 @@
       "version": "1.1.298",
       "notes": "Casa e Trabalho: digite rua e número e o app acha o endereço no mapa; gastos de transporte não pedem mais o diário emocional",
       "publishedAt": "2026-12-10T20:35:26.416Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.297",
-      "notes": "Mapa de Lugares agora no modo claro; a lista de idas e voltas fica recolhida em Revisar viagens",
-      "publishedAt": "2026-12-10T20:30:46.668Z",
       "kind": "web"
     }
   ]
