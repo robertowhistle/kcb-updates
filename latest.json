@@ -1,11 +1,11 @@
 {
-  "version": "1.1.340",
-  "notes": "Novo: marque um gasto como reembolsável pela empresa e ele volta como entrada a receber no mês seguinte",
-  "publishedAt": "2026-12-20T23:35:49.245Z",
+  "version": "1.1.341",
+  "notes": "A tela não pisca mais quando chegam registros novos nem quando aparece o aviso de atualização",
+  "publishedAt": "2026-12-20T23:41:36.739Z",
   "bundle": {
-    "file": "bundle-1.1.340.zip",
-    "sha256": "703f124c48ec68757f9aebc31aea9773517ebd9b4e509998275fc885770059c0",
-    "size": 6529807,
+    "file": "bundle-1.1.341.zip",
+    "sha256": "e00d2e0482a9a7cec7b7e90294d2786fdf5d38b6706946b83e6d22b62cc19eac",
+    "size": 6529470,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.341",
+      "notes": "A tela não pisca mais quando chegam registros novos nem quando aparece o aviso de atualização",
+      "publishedAt": "2026-12-20T23:41:36.739Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.340",
       "notes": "Novo: marque um gasto como reembolsável pela empresa e ele volta como entrada a receber no mês seguinte",
@@ -249,12 +255,6 @@
       "version": "1.1.302",
       "notes": "Gastos: média por dia da semana nas reservas (com a meta) e alertas em pílulas coloridas",
       "publishedAt": "2026-12-12T18:27:20.370Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.301",
-      "notes": "Tela de Gastos nova: gráfico de rosca com as categorias (toque numa fatia para ver o detalhe) e lista mais limpa",
-      "publishedAt": "2026-12-12T18:23:50.998Z",
       "kind": "web"
     }
   ]
