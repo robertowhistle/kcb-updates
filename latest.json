@@ -1,11 +1,11 @@
 {
-  "version": "1.1.339",
-  "notes": "Transações: o Pix no crédito mostra quanto foi de juros",
-  "publishedAt": "2026-12-20T23:28:56.583Z",
+  "version": "1.1.340",
+  "notes": "Novo: marque um gasto como reembolsável pela empresa e ele volta como entrada a receber no mês seguinte",
+  "publishedAt": "2026-12-20T23:35:49.245Z",
   "bundle": {
-    "file": "bundle-1.1.339.zip",
-    "sha256": "4e2e990a37720c602597148b43e8e4917c611d7e05dc7f59338c8b76719c2ae0",
-    "size": 6528565,
+    "file": "bundle-1.1.340.zip",
+    "sha256": "703f124c48ec68757f9aebc31aea9773517ebd9b4e509998275fc885770059c0",
+    "size": 6529807,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.340",
+      "notes": "Novo: marque um gasto como reembolsável pela empresa e ele volta como entrada a receber no mês seguinte",
+      "publishedAt": "2026-12-20T23:35:49.245Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.339",
       "notes": "Transações: o Pix no crédito mostra quanto foi de juros",
@@ -249,12 +255,6 @@
       "version": "1.1.301",
       "notes": "Tela de Gastos nova: gráfico de rosca com as categorias (toque numa fatia para ver o detalhe) e lista mais limpa",
       "publishedAt": "2026-12-12T18:23:50.998Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.300",
-      "notes": "Anuidade do cartão agora gera a fatura todo mês, mesmo sem compras",
-      "publishedAt": "2026-12-12T18:09:54.607Z",
       "kind": "web"
     }
   ]
