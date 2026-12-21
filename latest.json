@@ -1,11 +1,11 @@
 {
-  "version": "1.1.343",
-  "notes": "Empréstimos: suba o PDF do contrato e o app preenche tudo, mostra quanto custa quitar em cada data, até quando quitar dentro de um teto e quanto economiza adiantando parcelas. As parcelas entram sozinhas nos meses. Em Perfil > Configurações > Empréstimos e dívidas.",
-  "publishedAt": "2026-12-21T00:05:05.644Z",
+  "version": "1.1.344",
+  "notes": "Empréstimos e dívidas agora fica na aba Planejamento, com o valor para quitar hoje no próprio card.",
+  "publishedAt": "2026-12-21T00:07:12.692Z",
   "bundle": {
-    "file": "bundle-1.1.343.zip",
-    "sha256": "96f862401cc738639b48966441c6b73be27d220d4df3c4a6dff684dd5b5c0cea",
-    "size": 6541955,
+    "file": "bundle-1.1.344.zip",
+    "sha256": "c15f95b8c56731fc41ae369db7825607a1253d208d16f4f6ec25e8330a17d091",
+    "size": 6542247,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.344",
+      "notes": "Empréstimos e dívidas agora fica na aba Planejamento, com o valor para quitar hoje no próprio card.",
+      "publishedAt": "2026-12-21T00:07:12.692Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.343",
       "notes": "Empréstimos: suba o PDF do contrato e o app preenche tudo, mostra quanto custa quitar em cada data, até quando quitar dentro de um teto e quanto economiza adiantando parcelas. As parcelas entram sozinhas nos meses. Em Perfil > Configurações > Empréstimos e dívidas.",
@@ -249,12 +255,6 @@
       "version": "1.1.305",
       "notes": "Gastos: títulos dos cards em destaque",
       "publishedAt": "2026-12-12T19:04:08.462Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.304",
-      "notes": "Gastos: novo card Transporte no mês, separando ida e volta do trabalho das outras corridas",
-      "publishedAt": "2026-12-12T19:02:24.396Z",
       "kind": "web"
     }
   ]
