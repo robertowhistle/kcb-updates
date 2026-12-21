@@ -1,11 +1,11 @@
 {
-  "version": "1.1.342",
-  "notes": "Os números não recontam mais quando você volta para o app",
-  "publishedAt": "2026-12-20T23:43:43.716Z",
+  "version": "1.1.343",
+  "notes": "Empréstimos: suba o PDF do contrato e o app preenche tudo, mostra quanto custa quitar em cada data, até quando quitar dentro de um teto e quanto economiza adiantando parcelas. As parcelas entram sozinhas nos meses. Em Perfil > Configurações > Empréstimos e dívidas.",
+  "publishedAt": "2026-12-21T00:05:05.644Z",
   "bundle": {
-    "file": "bundle-1.1.342.zip",
-    "sha256": "ff4dbe89e6e2beb86c703204121db07b0e2831ffb835c0b54da9053351a14783",
-    "size": 6529415,
+    "file": "bundle-1.1.343.zip",
+    "sha256": "96f862401cc738639b48966441c6b73be27d220d4df3c4a6dff684dd5b5c0cea",
+    "size": 6541955,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.343",
+      "notes": "Empréstimos: suba o PDF do contrato e o app preenche tudo, mostra quanto custa quitar em cada data, até quando quitar dentro de um teto e quanto economiza adiantando parcelas. As parcelas entram sozinhas nos meses. Em Perfil > Configurações > Empréstimos e dívidas.",
+      "publishedAt": "2026-12-21T00:05:05.644Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.342",
       "notes": "Os números não recontam mais quando você volta para o app",
@@ -249,12 +255,6 @@
       "version": "1.1.304",
       "notes": "Gastos: novo card Transporte no mês, separando ida e volta do trabalho das outras corridas",
       "publishedAt": "2026-12-12T19:02:24.396Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.303",
-      "notes": "Semana nas reservas agora mostra a média por dia de cada reserva separada, com a meta de cada uma",
-      "publishedAt": "2026-12-12T18:28:25.967Z",
       "kind": "web"
     }
   ]
