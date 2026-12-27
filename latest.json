@@ -1,11 +1,11 @@
 {
-  "version": "1.1.345",
-  "notes": "Meu plano agora conta o empréstimo do contrato como uma dívida só, pelo valor de quitar hoje, e não pergunta mais se a fatura do cartão é dívida.",
-  "publishedAt": "2026-12-21T00:27:51.945Z",
+  "version": "1.1.346",
+  "notes": "A tela de login agora mostra o nome Dindin",
+  "publishedAt": "2026-12-27T19:32:18.395Z",
   "bundle": {
-    "file": "bundle-1.1.345.zip",
-    "sha256": "534a68afe99517fb84691c1eb10cafe44937cf83ffa625496667a6722be0c7d0",
-    "size": 6541278,
+    "file": "bundle-1.1.346.zip",
+    "sha256": "a52846c0d234352ee854ff6009a6c09cf0b3463561c6303e2ceeafa5089834ba",
+    "size": 6543454,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.346",
+      "notes": "A tela de login agora mostra o nome Dindin",
+      "publishedAt": "2026-12-27T19:32:18.395Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.345",
       "notes": "Meu plano agora conta o empréstimo do contrato como uma dívida só, pelo valor de quitar hoje, e não pergunta mais se a fatura do cartão é dívida.",
@@ -249,12 +255,6 @@
       "version": "1.1.307",
       "notes": "Gastos: os alertas saíram da tela",
       "publishedAt": "2026-12-12T19:08:00.971Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.306",
-      "notes": "Semana nas reservas: toque numa reserva para ver os gastos da semana que formam a média",
-      "publishedAt": "2026-12-12T19:05:34.725Z",
       "kind": "web"
     }
   ]
