@@ -1,11 +1,11 @@
 {
-  "version": "1.1.346",
-  "notes": "A tela de login agora mostra o nome Dindin",
-  "publishedAt": "2026-12-27T19:32:18.395Z",
+  "version": "1.1.347",
+  "notes": "Nova aba Guardado no mês: veja e edite o que você guardou",
+  "publishedAt": "2026-12-27T19:36:25.054Z",
   "bundle": {
-    "file": "bundle-1.1.346.zip",
-    "sha256": "a52846c0d234352ee854ff6009a6c09cf0b3463561c6303e2ceeafa5089834ba",
-    "size": 6543454,
+    "file": "bundle-1.1.347.zip",
+    "sha256": "5a150738cd2894c23ebb609483f22a23dd68bb40eedfad6de0cc028da197b570",
+    "size": 6542657,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.347",
+      "notes": "Nova aba Guardado no mês: veja e edite o que você guardou",
+      "publishedAt": "2026-12-27T19:36:25.054Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.346",
       "notes": "A tela de login agora mostra o nome Dindin",
@@ -249,12 +255,6 @@
       "version": "1.1.308",
       "notes": "Gastos: saiu a média por dia do mês inteiro",
       "publishedAt": "2026-12-12T19:09:15.872Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.307",
-      "notes": "Gastos: os alertas saíram da tela",
-      "publishedAt": "2026-12-12T19:08:00.971Z",
       "kind": "web"
     }
   ]
