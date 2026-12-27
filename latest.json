@@ -1,11 +1,11 @@
 {
-  "version": "1.1.350",
-  "notes": "Ícone novo do app: duas moedas",
-  "publishedAt": "2026-12-27T19:55:59.466Z",
+  "version": "1.1.351",
+  "notes": "Livre hoje zerado? Recomece com dinheiro da reserva financeira, escolhendo quanto precisa por dia",
+  "publishedAt": "2026-12-27T22:24:42.647Z",
   "bundle": {
-    "file": "bundle-1.1.350.zip",
-    "sha256": "d3e1a93ea0741c51c8b0c84fb1b73e7f171050cd8ea2d4825236b71ba9c79680",
-    "size": 6366473,
+    "file": "bundle-1.1.351.zip",
+    "sha256": "aa87e82a37fd0d1cea63ae1f853cd0a3ecd5d46f7e55dc154161d86b020b2a88",
+    "size": 6370397,
     "minNativeCode": 21
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Ícone novo do app: duas moedas"
   },
   "history": [
+    {
+      "version": "1.1.351",
+      "notes": "Livre hoje zerado? Recomece com dinheiro da reserva financeira, escolhendo quanto precisa por dia",
+      "publishedAt": "2026-12-27T22:24:42.647Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.350",
       "notes": "Ícone novo do app: duas moedas",
@@ -249,12 +255,6 @@
       "version": "1.1.312",
       "notes": "Reservas de uso: novo Período das reservas — escolha de que dia até que dia (pode ir até o mês seguinte, até o salário cair), com simulação de quanto dá por dia em cada reserva antes de ativar",
       "publishedAt": "2026-12-12T19:31:06.029Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.311",
-      "notes": "Home: o card Recomendações da IA saiu",
-      "publishedAt": "2026-12-12T19:24:56.800Z",
       "kind": "web"
     }
   ]
