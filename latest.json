@@ -1,22 +1,28 @@
 {
-  "version": "1.1.349",
-  "notes": "Replicar reservas de uso: use o padrão ou escolha quais reservas e o valor de cada uma",
-  "publishedAt": "2026-12-27T19:51:49.269Z",
+  "version": "1.1.350",
+  "notes": "Ícone novo do app: duas moedas",
+  "publishedAt": "2026-12-27T19:55:59.466Z",
   "bundle": {
-    "file": "bundle-1.1.349.zip",
-    "sha256": "c4ecdcb916fc9c39c7483ba7c0d8cecd530120e67b2475a487955b493ef5a2b3",
-    "size": 6545407,
-    "minNativeCode": 20
+    "file": "bundle-1.1.350.zip",
+    "sha256": "d3e1a93ea0741c51c8b0c84fb1b73e7f171050cd8ea2d4825236b71ba9c79680",
+    "size": 6366473,
+    "minNativeCode": 21
   },
   "apk": {
-    "file": "app-1.1.296.apk",
-    "sha256": "28e8afa02b04b0b9d3d01ba465dfc716d1aa5fde867f682ffbddf7b2e1a9c108",
-    "size": 12758110,
-    "versionCode": 20,
-    "versionName": "1.1.296",
-    "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
+    "file": "app-1.1.350.apk",
+    "sha256": "26c4393cda6ef4f16866f0b47ba918479018a2bf58225f58d850126afaa23d0a",
+    "size": 12417006,
+    "versionCode": 21,
+    "versionName": "1.1.350",
+    "notes": "Ícone novo do app: duas moedas"
   },
   "history": [
+    {
+      "version": "1.1.350",
+      "notes": "Ícone novo do app: duas moedas",
+      "publishedAt": "2026-12-27T19:55:59.466Z",
+      "kind": "apk"
+    },
     {
       "version": "1.1.349",
       "notes": "Replicar reservas de uso: use o padrão ou escolha quais reservas e o valor de cada uma",
@@ -249,12 +255,6 @@
       "version": "1.1.311",
       "notes": "Home: o card Recomendações da IA saiu",
       "publishedAt": "2026-12-12T19:24:56.800Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.310",
-      "notes": "Gastos sem ícone próprio (ex.: Despesas eventuais) agora mostram a logo do banco ou cartão em que foram feitos",
-      "publishedAt": "2026-12-12T19:13:46.659Z",
       "kind": "web"
     }
   ]
