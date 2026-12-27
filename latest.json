@@ -1,11 +1,11 @@
 {
-  "version": "1.1.348",
-  "notes": "Ao excluir guardados pela seleção, escolha se o valor volta ou não ao saldo livre",
-  "publishedAt": "2026-12-27T19:39:28.330Z",
+  "version": "1.1.349",
+  "notes": "Replicar reservas de uso: use o padrão ou escolha quais reservas e o valor de cada uma",
+  "publishedAt": "2026-12-27T19:51:49.269Z",
   "bundle": {
-    "file": "bundle-1.1.348.zip",
-    "sha256": "94e53d4f77c8f0fb4577512b35b949cf197f6b9e51da03eaf009190fb65add7c",
-    "size": 6544653,
+    "file": "bundle-1.1.349.zip",
+    "sha256": "c4ecdcb916fc9c39c7483ba7c0d8cecd530120e67b2475a487955b493ef5a2b3",
+    "size": 6545407,
     "minNativeCode": 20
   },
   "apk": {
@@ -17,6 +17,12 @@
     "notes": "Mapa de verdade no card Lugares; Proibições viram Restrições; botões de Onde mais gastei legíveis"
   },
   "history": [
+    {
+      "version": "1.1.349",
+      "notes": "Replicar reservas de uso: use o padrão ou escolha quais reservas e o valor de cada uma",
+      "publishedAt": "2026-12-27T19:51:49.269Z",
+      "kind": "web"
+    },
     {
       "version": "1.1.348",
       "notes": "Ao excluir guardados pela seleção, escolha se o valor volta ou não ao saldo livre",
@@ -249,12 +255,6 @@
       "version": "1.1.310",
       "notes": "Gastos sem ícone próprio (ex.: Despesas eventuais) agora mostram a logo do banco ou cartão em que foram feitos",
       "publishedAt": "2026-12-12T19:13:46.659Z",
-      "kind": "web"
-    },
-    {
-      "version": "1.1.309",
-      "notes": "Gastos: a comparação com o mês anterior agora usa o mesmo período (ex.: 1 a 12 de nov)",
-      "publishedAt": "2026-12-12T19:10:20.439Z",
       "kind": "web"
     }
   ]
